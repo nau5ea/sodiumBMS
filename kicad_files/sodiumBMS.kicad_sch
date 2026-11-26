@@ -1,7 +1,7 @@
 (kicad_sch
 	(version 20260306)
 	(generator "eeschema")
-	(generator_version "10.99")
+	(generator_version "10.0")
 	(uuid "fcdd2084-f4ec-4b1b-b9ac-497c327c0303")
 	(paper "A4")
 	(lib_symbols
@@ -3869,6 +3869,174 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ffdc3654-9d2a-4402-a8b5-e614ba15ed3b")
+	)
+	(no_connect
+		(at 133.35 135.89)
+		(uuid "08f4f803-39bd-41b9-b4a7-4d79608dc822")
+	)
+	(no_connect
+		(at 120.65 163.83)
+		(uuid "0f271734-05f2-4fb6-b908-d13df2080439")
+	)
+	(no_connect
+		(at 133.35 97.79)
+		(uuid "121b28e2-9b1f-44d6-b8bd-2be65fb2e639")
+	)
+	(no_connect
+		(at 97.79 153.67)
+		(uuid "1493a8f0-43fe-466c-93b4-eed1837a8d28")
+	)
+	(no_connect
+		(at 133.35 115.57)
+		(uuid "23649d1f-56f3-4c7a-a472-3790ebe39c8c")
+	)
+	(no_connect
+		(at 133.35 140.97)
+		(uuid "37f88c76-ca59-47a5-abec-2a7555297340")
+	)
+	(no_connect
+		(at 118.11 74.93)
+		(uuid "387d2b7c-e2d9-4c09-af8a-b388a4d0d68e")
+	)
+	(no_connect
+		(at 97.79 140.97)
+		(uuid "3e104db5-8f67-4c66-ac7c-8944125a4a61")
+	)
+	(no_connect
+		(at 133.35 133.35)
+		(uuid "44d1d27b-3493-4a22-9a93-f5f364c1f3d6")
+	)
+	(no_connect
+		(at 123.19 74.93)
+		(uuid "459269f9-cbb9-4aa0-ac07-93044b41e8da")
+	)
+	(no_connect
+		(at 97.79 156.21)
+		(uuid "4807a410-2bce-40ce-b879-81e793863cb9")
+	)
+	(no_connect
+		(at 97.79 143.51)
+		(uuid "4b665412-2060-413d-b204-0c5d29cffd5f")
+	)
+	(no_connect
+		(at 97.79 125.73)
+		(uuid "4eab3fcd-fafa-4ef5-94eb-5047bd2726d7")
+	)
+	(no_connect
+		(at 97.79 151.13)
+		(uuid "50f6878f-5d45-4698-8908-05e32b38a4fe")
+	)
+	(no_connect
+		(at 133.35 130.81)
+		(uuid "5b216af5-a3c5-4f1f-bafc-dc676e002b11")
+	)
+	(no_connect
+		(at 133.35 158.75)
+		(uuid "5babb68e-92de-44e9-821e-e7789ebd04a9")
+	)
+	(no_connect
+		(at 133.35 123.19)
+		(uuid "65668e53-c11b-4628-935e-5e0125a5ad53")
+	)
+	(no_connect
+		(at 115.57 163.83)
+		(uuid "6ab30349-041d-4ece-89e0-40afd01c3f9d")
+	)
+	(no_connect
+		(at 133.35 138.43)
+		(uuid "757ed9b1-ae45-4057-aa72-1c49efb23cde")
+	)
+	(no_connect
+		(at 110.49 74.93)
+		(uuid "764160c1-d44c-48e4-b9c0-b962cbeffec1")
+	)
+	(no_connect
+		(at 97.79 128.27)
+		(uuid "79d81f31-05b6-452f-9190-96960ba77f8e")
+	)
+	(no_connect
+		(at 97.79 135.89)
+		(uuid "80758f85-e88d-4c0c-acb3-9a00e65450f1")
+	)
+	(no_connect
+		(at 97.79 115.57)
+		(uuid "85ee8af8-ddeb-443a-86a4-955be274c7bb")
+	)
+	(no_connect
+		(at 97.79 146.05)
+		(uuid "8d396a2a-f757-453e-8598-7f2a8a37615b")
+	)
+	(no_connect
+		(at 133.35 118.11)
+		(uuid "93ae6a97-2792-4926-880a-c52d11306b74")
+	)
+	(no_connect
+		(at 120.65 74.93)
+		(uuid "a8671949-bf6b-42e8-9926-b80845a61406")
+	)
+	(no_connect
+		(at 133.35 153.67)
+		(uuid "a9046a89-25d3-40cf-8b7d-be0823221ea9")
+	)
+	(no_connect
+		(at 97.79 158.75)
+		(uuid "aae38c2f-73ac-4e70-bcdc-710238ffe252")
+	)
+	(no_connect
+		(at 133.35 151.13)
+		(uuid "adebdac9-76d6-4a31-815a-e9844569b195")
+	)
+	(no_connect
+		(at 97.79 133.35)
+		(uuid "ae1d426e-00fe-4cdb-abc4-c9bb45a175e2")
+	)
+	(no_connect
+		(at 133.35 80.01)
+		(uuid "b551090f-708a-4988-bc30-b2c0e7687724")
+	)
+	(no_connect
+		(at 133.35 100.33)
+		(uuid "b6840f96-4da9-4774-ac8d-b791102b6f95")
+	)
+	(no_connect
+		(at 97.79 123.19)
+		(uuid "b8ef4084-b750-42a5-a6e4-31d2b073ee45")
+	)
+	(no_connect
+		(at 110.49 163.83)
+		(uuid "bd769f75-c1b4-4fe0-8338-009b28be2cac")
+	)
+	(no_connect
+		(at 133.35 113.03)
+		(uuid "c344c3b7-19d4-4224-b3a2-ce8eddbff795")
+	)
+	(no_connect
+		(at 97.79 130.81)
+		(uuid "c67de2b6-ee6d-4a9c-99c3-59ed22a8ead0")
+	)
+	(no_connect
+		(at 97.79 148.59)
+		(uuid "e2026dd0-d79b-4422-8607-6e4c9b5b64a5")
+	)
+	(no_connect
+		(at 97.79 138.43)
+		(uuid "e2467bce-3577-484d-9c56-b8dd3ba6f956")
+	)
+	(no_connect
+		(at 97.79 120.65)
+		(uuid "f0504586-d41c-494f-b8f2-3ad265d304ef")
+	)
+	(no_connect
+		(at 118.11 163.83)
+		(uuid "f5021691-b888-4f9b-8148-67b158e7847a")
+	)
+	(no_connect
+		(at 113.03 163.83)
+		(uuid "f6cd6925-413a-4ca3-9ad2-60150d665905")
+	)
+	(no_connect
+		(at 133.35 156.21)
+		(uuid "f7f017f8-1194-4be2-83e7-7757cd0b2c0b")
 	)
 	(wire
 		(pts
