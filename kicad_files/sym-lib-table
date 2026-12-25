@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "sodiumBMS") (type "KiCad") (uri "${KIPRJMOD}/sodiumBMS.kicad_sym") (options "") (descr "Project symbols: BQ76905, BQ24172, CYPD3177, AO4407A, AO4404B"))
+)

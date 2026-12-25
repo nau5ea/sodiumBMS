@@ -1,0 +1,1 @@
+{"kind": "pcb", "name": "sodiumBMS main board", "source": "sodiumBMS.kicad_pcb", "qty": 5, "options": {"layers": 4, "thickness_mm": 1.6}, "features": {"width_mm": 100, "height_mm": 80, "min_drill_mm": 0.3}}
